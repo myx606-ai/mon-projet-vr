@@ -1,0 +1,20 @@
+[
+	{
+		"AnSceneNodeScene_202" : [
+			{
+				"frameNumber" : "0",
+				"layerNumber" : "0",
+				"script" : "sc_AnSceneNodeScene_202_0_0_fn;"
+			}
+		]
+	},
+	{
+		"Symbol_207" : [
+			{
+				"frameNumber" : "28",
+				"layerNumber" : "0",
+				"script" : "mc_symbol_Symbol_207_28_0_fn;"
+			}
+		]
+	}
+]

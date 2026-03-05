@@ -1,0 +1,1445 @@
+{
+	"scenes" : [
+		{
+			"nodes" : [
+				15
+			]
+		}
+	],
+	"nodes" : [
+		{
+			"name" : "AnNode0",
+			"mesh" : 0,
+			"translation" : [
+				216.907471,
+				-59.350006,
+				353.787598
+			],
+			"scale" : [
+				0.626657,
+				0.539992,
+				1
+			],
+			"rotation" : [
+				0,
+				0.971997,
+				0,
+				-0.234993
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 1,
+				"nodeType" : "Other",
+				"layerNum" : 1,
+				"transformPt" : [
+					94,
+					81,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAAA=="
+				}
+			}
+		},
+		{
+			"name" : "AnNode1",
+			"mesh" : 1,
+			"translation" : [
+				-380.441772,
+				-73.799988,
+				-178.397644
+			],
+			"scale" : [
+				1.459978,
+				0.943319,
+				1
+			],
+			"rotation" : [
+				0,
+				0.460761,
+				0,
+				0.887524
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 1,
+				"objId" : 2,
+				"nodeType" : "Other",
+				"layerNum" : 1,
+				"transformPt" : [
+					219,
+					141.5,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AACAPw=="
+				}
+			}
+		},
+		{
+			"name" : "AnNode2",
+			"mesh" : 2,
+			"translation" : [
+				-361.726379,
+				4.25,
+				242.283691
+			],
+			"scale" : [
+				2.706625,
+				2.846623,
+				1
+			],
+			"rotation" : [
+				0,
+				0.797079,
+				0,
+				0.603875
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 2,
+				"objId" : 3,
+				"nodeType" : "Other",
+				"layerNum" : 1,
+				"transformPt" : [
+					406,
+					427,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAQA=="
+				}
+			}
+		},
+		{
+			"name" : "AnNode3",
+			"mesh" : 3,
+			"translation" : [
+				360.14917,
+				-1.450012,
+				-205.387573
+			],
+			"scale" : [
+				0.513326,
+				0.289996,
+				1
+			],
+			"rotation" : [
+				0,
+				-0.528837,
+				0,
+				0.848724
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 3,
+				"objId" : 4,
+				"nodeType" : "Other",
+				"layerNum" : 1,
+				"transformPt" : [
+					77,
+					43.5,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AABAQA=="
+				}
+			}
+		},
+		{
+			"name" : "AnMovieClipmask2",
+			"children" : [
+				17
+			],
+			"translation" : [
+				413.622925,
+				-66.450012,
+				12.198242
+			],
+			"rotation" : [
+				0,
+				-0.717453,
+				0,
+				0.696607
+			],
+			"extras" : {
+				"symbolName" : "mask2",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 4,
+				"objId" : 5,
+				"nodeType" : "MovieClip",
+				"layerNum" : 1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AACAQA=="
+				}
+			}
+		},
+		{
+			"name" : "AnMovieClipmask01",
+			"children" : [
+				18
+			],
+			"translation" : [
+				367.765747,
+				-244.450012,
+				189.68689
+			],
+			"rotation" : [
+				0,
+				-0.853932,
+				0,
+				0.520385
+			],
+			"extras" : {
+				"symbolName" : "mask01",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 5,
+				"objId" : 6,
+				"nodeType" : "MovieClip",
+				"layerNum" : 1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AACgQA=="
+				}
+			}
+		},
+		{
+			"name" : "next_btn",
+			"children" : [
+				19
+			],
+			"translation" : [
+				26.032837,
+				105.899994,
+				-412.983154
+			],
+			"rotation" : [
+				0,
+				-0.031471,
+				0,
+				0.999505
+			],
+			"extras" : {
+				"symbolName" : "fleche",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 6,
+				"objId" : 7,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AADAQA=="
+				}
+			}
+		},
+		{
+			"name" : "btn4",
+			"children" : [
+				20
+			],
+			"translation" : [
+				413.608032,
+				-43.549988,
+				12.697998
+			],
+			"scale" : [
+				0.321945,
+				0.321945,
+				1
+			],
+			"rotation" : [
+				0,
+				-0.717874,
+				0,
+				0.696173
+			],
+			"extras" : {
+				"symbolName" : "Btn_Toggle",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 7,
+				"objId" : 8,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0,
+					0.15,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : "AACAPwAAAIDbD0nA"
+				},
+				"zOrderData" : {
+					"base64Str" : "AADgQA=="
+				}
+			}
+		},
+		{
+			"name" : "btn3",
+			"children" : [
+				21
+			],
+			"translation" : [
+				372.045166,
+				-7.25,
+				-181.149536
+			],
+			"scale" : [
+				0.087219,
+				0.087219,
+				1
+			],
+			"rotation" : [
+				0,
+				-0.530204,
+				0,
+				0.84787
+			],
+			"extras" : {
+				"symbolName" : "Btn_Toggle",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 8,
+				"objId" : 9,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAQQ=="
+				}
+			}
+		},
+		{
+			"name" : "btn5",
+			"children" : [
+				22
+			],
+			"translation" : [
+				188.396973,
+				-67.399994,
+				368.428223
+			],
+			"scale" : [
+				0.162689,
+				0.162689,
+				1
+			],
+			"rotation" : [
+				0,
+				0.972203,
+				0,
+				-0.234141
+			],
+			"extras" : {
+				"symbolName" : "Btn_Toggle",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 9,
+				"objId" : 10,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0.05,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAQQQ=="
+				}
+			}
+		},
+		{
+			"name" : "btn1",
+			"children" : [
+				23
+			],
+			"translation" : [
+				-409.978821,
+				-89.049988,
+				56.126465
+			],
+			"scale" : [
+				0.656601,
+				0.656601,
+				1
+			],
+			"rotation" : [
+				0,
+				0.753537,
+				0,
+				0.657406
+			],
+			"extras" : {
+				"symbolName" : "Btn_Toggle",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 10,
+				"objId" : 11,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0,
+					0.1,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : "AACAPwAAAIDbD0nA"
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAgQQ=="
+				}
+			}
+		},
+		{
+			"name" : "counterDisplay_mc",
+			"children" : [
+				24
+			],
+			"translation" : [
+				-219.230225,
+				113.899994,
+				-350.957092
+			],
+			"rotation" : [
+				0,
+				0.275566,
+				0,
+				0.961282
+			],
+			"extras" : {
+				"symbolName" : "counterDisplay",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 11,
+				"objId" : 12,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAwQQ=="
+				}
+			}
+		},
+		{
+			"name" : "rewardAnim_mc",
+			"children" : [
+				25
+			],
+			"translation" : [
+				-387.37146,
+				60.75,
+				-145.520325
+			],
+			"rotation" : [
+				0,
+				0.569357,
+				0,
+				0.822091
+			],
+			"extras" : {
+				"symbolName" : "reward",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 12,
+				"objId" : 13,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AABAQQ=="
+				}
+			}
+		},
+		{
+			"name" : "btn2",
+			"children" : [
+				26
+			],
+			"translation" : [
+				-346.871704,
+				-84.549988,
+				-225.638733
+			],
+			"scale" : [
+				0.253693,
+				0.253693,
+				1
+			],
+			"rotation" : [
+				0,
+				0.476822,
+				0,
+				0.879
+			],
+			"extras" : {
+				"symbolName" : "Btn_Toggle",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 13,
+				"objId" : 14,
+				"nodeType" : "MovieClip",
+				"layerNum" : 2,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : "AACAPwAAAIDbD0nA"
+				},
+				"zOrderData" : {
+					"base64Str" : "AABQQQ=="
+				}
+			}
+		},
+		{
+			"name" : "AnNode14",
+			"mesh" : 4,
+			"scale" : [
+				-1,
+				-1,
+				1
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 14,
+				"objId" : 15,
+				"nodeType" : "Other",
+				"layerNum" : 3,
+				"transformPt" : [
+					1300,
+					325,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AABgQQ=="
+				}
+			}
+		},
+		{
+			"name" : "AnSceneNodeScene%201",
+			"children" : [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				16
+			],
+			"scale" : [
+				1,
+				-1,
+				1
+			],
+			"extras" : {
+				"symbolName" : "AnSceneNodeScene%201",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 151,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 0,
+				"nodeType" : "MovieClip",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAAA=="
+				}
+			}
+		},
+		{
+			"name" : "AnDummyNode",
+			"mesh" : 5,
+			"translation" : [
+				-1300,
+				325,
+				-413.802856
+			],
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAAA=="
+				}
+			}
+		},
+		{
+			"name" : "node_17",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_18",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_19",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_20",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_21",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_22",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_23",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_24",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_25",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_26",
+			"mesh" : 5,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		}
+	],
+	"meshes" : [
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+						"POSITION" : 0,
+						"TEXCOORD_0" : 8
+					},
+					"indices" : 2,
+					"material" : 0
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+						"POSITION" : 0,
+						"TEXCOORD_0" : 9
+					},
+					"indices" : 2,
+					"material" : 0
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+						"POSITION" : 0,
+						"TEXCOORD_0" : 10
+					},
+					"indices" : 2,
+					"material" : 0
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+						"POSITION" : 0,
+						"TEXCOORD_0" : 11
+					},
+					"indices" : 2,
+					"material" : 0
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+						"POSITION" : 3,
+						"TEXCOORD_0" : 4
+					},
+					"indices" : 5,
+					"material" : 1
+				}
+			]
+		},
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+						"POSITION" : 7
+					},
+					"indices" : 6,
+					"material" : 2
+				}
+			]
+		}
+	],
+	"animations" : [
+		{
+			"name" : "AnSceneNodeScene%201",
+			"samplers" : [],
+			"channels" : []
+		}
+	],
+	"buffers" : [
+		{
+			"uri" : "AnSceneNodeScene%201.bin",
+			"byteLength" : 54524
+		}
+	],
+	"bufferViews" : [
+		{
+			"buffer" : 0,
+			"byteOffset" : 0,
+			"byteLength" : 48,
+			"target" : 34962
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 48,
+			"byteLength" : 32
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 80,
+			"byteLength" : 24,
+			"target" : 34963
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 104,
+			"byteLength" : 15252,
+			"target" : 34962
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 15356,
+			"byteLength" : 10168
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 25524,
+			"byteLength" : 28800,
+			"target" : 34963
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 54324,
+			"byteLength" : 24,
+			"target" : 34963
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 54348,
+			"byteLength" : 48,
+			"target" : 34962
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 54396,
+			"byteLength" : 32
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 54428,
+			"byteLength" : 32
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 54460,
+			"byteLength" : 32
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 54492,
+			"byteLength" : 32
+		}
+	],
+	"accessors" : [
+		{
+			"name" : "accessor_0",
+			"bufferView" : 0,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC3",
+			"max" : [
+				100,
+				0,
+				0
+			],
+			"min" : [
+				0,
+				-100,
+				0
+			]
+		},
+		{
+			"name" : "accessor_1",
+			"bufferView" : 1,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC2",
+			"max" : [
+				1,
+				1
+			],
+			"min" : [
+				0,
+				0
+			]
+		},
+		{
+			"name" : "accessor_2",
+			"bufferView" : 2,
+			"byteOffset" : 0,
+			"componentType" : 5125,
+			"count" : 6,
+			"type" : "SCALAR",
+			"max" : [
+				3
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_3",
+			"bufferView" : 3,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 1271,
+			"type" : "VEC3",
+			"max" : [
+				413.802856,
+				325,
+				413.802856
+			],
+			"min" : [
+				-413.802856,
+				-325,
+				-413.802856
+			]
+		},
+		{
+			"name" : "accessor_4",
+			"bufferView" : 4,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 1271,
+			"type" : "VEC2",
+			"max" : [
+				1,
+				1
+			],
+			"min" : [
+				0,
+				0
+			]
+		},
+		{
+			"name" : "accessor_5",
+			"bufferView" : 5,
+			"byteOffset" : 0,
+			"componentType" : 5125,
+			"count" : 7200,
+			"type" : "SCALAR",
+			"max" : [
+				1270
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_6",
+			"bufferView" : 6,
+			"byteOffset" : 0,
+			"componentType" : 5125,
+			"count" : 6,
+			"type" : "SCALAR",
+			"max" : [
+				3
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_7",
+			"bufferView" : 7,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC3",
+			"max" : [
+				100,
+				0,
+				0
+			],
+			"min" : [
+				0,
+				-100,
+				0
+			]
+		},
+		{
+			"name" : "accessor_8",
+			"bufferView" : 8,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC2",
+			"max" : [
+				0.709961,
+				0.158203
+			],
+			"min" : [
+				0.618164,
+				0
+			]
+		},
+		{
+			"name" : "accessor_9",
+			"bufferView" : 9,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC2",
+			"max" : [
+				0.614258,
+				0.276367
+			],
+			"min" : [
+				0.400391,
+				0
+			]
+		},
+		{
+			"name" : "accessor_10",
+			"bufferView" : 10,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC2",
+			"max" : [
+				0.396484,
+				0.833984
+			],
+			"min" : [
+				0,
+				0
+			]
+		},
+		{
+			"name" : "accessor_11",
+			"bufferView" : 11,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC2",
+			"max" : [
+				0.789062,
+				0.084961
+			],
+			"min" : [
+				0.713867,
+				0
+			]
+		}
+	],
+	"materials" : [
+		{
+			"pbrMetallicRoughness" : {
+				"baseColorTexture" : {
+					"index" : 0
+				}
+			},
+			"alphaMode" : "BLEND",
+			"doubleSided" : true
+		},
+		{
+			"pbrMetallicRoughness" : {
+				"baseColorTexture" : {
+					"index" : 1
+				}
+			},
+			"alphaMode" : "BLEND",
+			"doubleSided" : true
+		},
+		{
+			"pbrMetallicRoughness" : {
+				"baseColorFactor" : [
+					1,
+					1,
+					1,
+					0.9
+				]
+			},
+			"alphaMode" : "BLEND",
+			"doubleSided" : false
+		}
+	],
+	"samplers" : [
+		{
+			"magFilter" : 9729,
+			"minFilter" : 9729,
+			"wrapS" : 33071,
+			"wrapT" : 33071
+		}
+	],
+	"textures" : [
+		{
+			"sampler" : 0,
+			"source" : 0
+		},
+		{
+			"sampler" : 0,
+			"source" : 1
+		}
+	],
+	"images" : [
+		{
+			"uri" : "../AnSceneNodeScene%201_anAtlas_0.png"
+		},
+		{
+			"uri" : "../Image23.png"
+		}
+	],
+	"asset" : {
+		"version" : "2.0",
+		"generator" : "Adobe Animate CC 2019",
+		"extras" : {
+			"type" : "VR_Pano",
+			"fps" : 24,
+			"symbolGLTF" : false
+		}
+	}
+}

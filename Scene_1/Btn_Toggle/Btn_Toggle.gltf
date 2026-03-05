@@ -1,0 +1,453 @@
+{
+	"scenes" : [
+		{
+			"nodes" : [
+				2
+			]
+		}
+	],
+	"nodes" : [
+		{
+			"name" : "myToggleButton_mc",
+			"children" : [
+				4
+			],
+			"extras" : {
+				"symbolName" : "Symbol%205",
+				"startFrame" : 0,
+				"endFrame" : 1,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 1,
+				"nodeType" : "MovieClip",
+				"layerNum" : 1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAAA=="
+				}
+			}
+		},
+		{
+			"name" : "dance_btn",
+			"children" : [
+				5
+			],
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"symbolName" : "Symbol%204",
+				"startFrame" : 1,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2,
+				"nodeType" : "MovieClip",
+				"layerNum" : 1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : "AAAAAAAAAIAAAACAAAAAAAAAAIAAAACAAAAAPj4Ghj4+BoY+q6oqPj4Ghj4+BoY+"
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAAA=="
+				}
+			}
+		},
+		{
+			"name" : "Btn_Toggle",
+			"children" : [
+				0,
+				1,
+				3
+			],
+			"extras" : {
+				"symbolName" : "Btn_Toggle",
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 4,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 0,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAAA=="
+				}
+			}
+		},
+		{
+			"name" : "AnDummyNode",
+			"mesh" : 0,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : "AAAAAA=="
+				}
+			}
+		},
+		{
+			"name" : "node_4",
+			"mesh" : 0,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		},
+		{
+			"name" : "node_5",
+			"mesh" : 0,
+			"scale" : [
+				0,
+				0,
+				0
+			],
+			"extras" : {
+				"startFrame" : 0,
+				"endFrame" : 0,
+				"ownLength" : 0,
+				"loopTimeline" : true,
+				"placeAfterObjId" : 0,
+				"objId" : 2147483645,
+				"nodeType" : "Other",
+				"layerNum" : -1,
+				"transformPt" : [
+					0,
+					0,
+					0,
+					1
+				],
+				"skewData" : {
+					"base64Str" : ""
+				},
+				"zOrderData" : {
+					"base64Str" : ""
+				}
+			}
+		}
+	],
+	"meshes" : [
+		{
+			"primitives" : [
+				{
+					"attributes" : {
+						"POSITION" : 1
+					},
+					"indices" : 0,
+					"material" : 0
+				}
+			]
+		}
+	],
+	"animations" : [
+		{
+			"name" : "Btn_Toggle",
+			"samplers" : [
+				{
+					"input" : 2,
+					"interpolation" : "STEP",
+					"output" : 3
+				},
+				{
+					"input" : 4,
+					"interpolation" : "STEP",
+					"output" : 5
+				},
+				{
+					"input" : 6,
+					"interpolation" : "STEP",
+					"output" : 7
+				},
+				{
+					"input" : 8,
+					"interpolation" : "STEP",
+					"output" : 9
+				}
+			],
+			"channels" : [
+				{
+					"sampler" : 0,
+					"target" : {
+						"node" : 0,
+						"path" : "scale"
+					}
+				},
+				{
+					"sampler" : 1,
+					"target" : {
+						"node" : 1,
+						"path" : "scale"
+					}
+				},
+				{
+					"sampler" : 2,
+					"target" : {
+						"node" : 1,
+						"path" : "translation"
+					}
+				},
+				{
+					"sampler" : 3,
+					"target" : {
+						"node" : 1,
+						"path" : "rotation"
+					}
+				}
+			]
+		}
+	],
+	"buffers" : [
+		{
+			"uri" : "Btn_Toggle.bin",
+			"byteLength" : 276
+		}
+	],
+	"bufferViews" : [
+		{
+			"buffer" : 0,
+			"byteOffset" : 0,
+			"byteLength" : 24,
+			"target" : 34963
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 24,
+			"byteLength" : 48,
+			"target" : 34962
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 72,
+			"byteLength" : 48
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 120,
+			"byteLength" : 48
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 168,
+			"byteLength" : 48
+		},
+		{
+			"buffer" : 0,
+			"byteOffset" : 216,
+			"byteLength" : 60
+		}
+	],
+	"accessors" : [
+		{
+			"name" : "accessor_0",
+			"bufferView" : 0,
+			"byteOffset" : 0,
+			"componentType" : 5125,
+			"count" : 6,
+			"type" : "SCALAR",
+			"max" : [
+				3
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_1",
+			"bufferView" : 1,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 4,
+			"type" : "VEC3",
+			"max" : [
+				100,
+				0,
+				0
+			],
+			"min" : [
+				0,
+				-100,
+				0
+			]
+		},
+		{
+			"name" : "accessor_2",
+			"bufferView" : 2,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "SCALAR",
+			"max" : [
+				0.166667
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_3",
+			"bufferView" : 2,
+			"byteOffset" : 12,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "VEC3"
+		},
+		{
+			"name" : "accessor_4",
+			"bufferView" : 3,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "SCALAR",
+			"max" : [
+				0.166667
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_5",
+			"bufferView" : 3,
+			"byteOffset" : 12,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "VEC3"
+		},
+		{
+			"name" : "accessor_6",
+			"bufferView" : 4,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "SCALAR",
+			"max" : [
+				0.166667
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_7",
+			"bufferView" : 4,
+			"byteOffset" : 12,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "VEC3"
+		},
+		{
+			"name" : "accessor_8",
+			"bufferView" : 5,
+			"byteOffset" : 0,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "SCALAR",
+			"max" : [
+				0.166667
+			],
+			"min" : [
+				0
+			]
+		},
+		{
+			"name" : "accessor_9",
+			"bufferView" : 5,
+			"byteOffset" : 12,
+			"componentType" : 5126,
+			"count" : 3,
+			"type" : "VEC4"
+		}
+	],
+	"materials" : [
+		{
+			"pbrMetallicRoughness" : {
+				"baseColorFactor" : [
+					1,
+					1,
+					1,
+					0.9
+				]
+			},
+			"alphaMode" : "BLEND",
+			"doubleSided" : false
+		}
+	],
+	"asset" : {
+		"version" : "2.0",
+		"generator" : "Adobe Animate CC 2019",
+		"extras" : {
+			"type" : "VR_Pano",
+			"fps" : 24,
+			"symbolGLTF" : true
+		}
+	}
+}
